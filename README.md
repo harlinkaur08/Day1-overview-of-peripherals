@@ -22,7 +22,7 @@ Created a CSV file listing the physical peripherals connected to my laptop, incl
 - Collected printer information using PowerShell.
 
 ### Task 4: Invoice Scanning
-Pending – Requires access to a physical scanner.
+- Prepared invoice images at 150 DPI and 300 DPI.
 
 ## Files Included
 - `medical_store_peripherals.csv`
@@ -31,10 +31,12 @@ Pending – Requires access to a physical scanner.
 - `cam_driver.txt`
 - `test_page.pdf`
 - `printer_info.txt`
+- `invoice_150.jpg`
+- `invoice_300.jpg`
 
 ## Tools Used
 - Windows Device Manager
 - Windows Camera
 - Windows PowerShell
 - Microsoft Print to PDF
-
+- Image DPI Converter
